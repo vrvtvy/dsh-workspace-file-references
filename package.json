@@ -1,6 +1,6 @@
 {
   "name": "dsh-workspace-file-references",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "List files and folders from every directory of a session's workspace environment in the @ mention menu.",
   "type": "module",
   "main": "./index.js",

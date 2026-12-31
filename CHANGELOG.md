@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.1.1] - 2026-12-31
+
+### 改进 / Improvements
+
+- 文档截图脱敏：裁掉左侧工作区/会话列表、窗口标题栏和底部账号信息；首张截图对主工作目录（`.dsh`）的本地子目录名称做模糊处理，避免暴露本地工作区内容。
+- 通过 GitHub Actions Trusted Publishing（OIDC）发布本版本，完成 npm Trusted Publisher 配置的首次发布验证。
+
 ## [0.1.0] - 2026-12-31
 
 ### 新增 / Features
