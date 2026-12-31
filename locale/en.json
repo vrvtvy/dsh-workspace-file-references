@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace file mentions",
+    "description": "Includes files and folders from every directory of the session's workspace environment in the @ mention menu. The main directory keeps relative paths; other directories appear as absolute paths. Turn off to restore the built-in current-directory-only completion."
+  }
+}

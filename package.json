@@ -1,0 +1,62 @@
+{
+  "name": "dsh-workspace-file-references",
+  "version": "0.1.0",
+  "description": "List files and folders from every directory of a session's workspace environment in the @ mention menu.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "license": "MIT",
+  "author": "vrvtvy <icivx@outlook.com>",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.4.1-alpha.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vrvtvy/dsh-workspace-file-references.git"
+  },
+  "homepage": "https://github.com/vrvtvy/dsh-workspace-file-references#readme",
+  "bugs": {
+    "url": "https://github.com/vrvtvy/dsh-workspace-file-references/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "file-reference",
+    "workspace",
+    "multi-directory",
+    "mention",
+    "at-mention"
+  ]
+}

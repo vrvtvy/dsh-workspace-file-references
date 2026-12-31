@@ -1,0 +1,3 @@
+- insert:
+    - id: workspace-file-references
+      name: 'dsh-workspace-file-references'
