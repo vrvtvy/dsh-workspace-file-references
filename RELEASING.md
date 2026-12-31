@@ -4,23 +4,24 @@
 
 This repository publishes to npm from a **GitHub Release** through **Trusted Publishing (OIDC)** with provenance attestation and no stored npm token.
 
-## 一次性配置 / One-time setup
+## 当前状态 / Current status
 
-首个版本 `0.1.0` 需要先通过 npm 账号登录后手动发布一次（或使用有发布权限的 npm token 执行 `npm publish --access public`），包在 npm 上存在后，在 npm 包页面 <https://www.npmjs.com/package/dsh-workspace-file-references/access> 的 **Trusted Publisher → GitHub Actions** 填写：
+- 首个版本 `0.1.0` 已于 2026-12-31 发布到 npm 官方源（`latest` = `0.1.0`）。
+- npm **Trusted Publishing** 已配置完成：
+  - Organization or user: `vrvtvy`
+  - Repository: `dsh-workspace-file-references`
+  - Workflow filename: `release.yml`
+  - Permissions: `publish`（`createPackage`，同时包含 `createStagedPackage`）
+- 之后发布新版本只需按下方步骤推送 tag 并创建 GitHub Release，无需本机 npm 登录或 2FA 验证。
 
-| 字段 | 值 |
-| --- | --- |
-| Organization or user | `vrvtvy` |
-| Repository | `dsh-workspace-file-references` |
-| Workflow filename | `release.yml` |
-| Environment name | 留空 / leave empty |
+## 重新绑定 Trusted Publisher（仅迁移仓库或重建配置时需要）
 
-也可以用 CLI（需要已登录 npm 并完成一次性验证）：
+在 npm 包页面 <https://www.npmjs.com/package/dsh-workspace-file-references/access> 的 **Trusted Publisher → GitHub Actions** 填写上表字段；或用 CLI（需本机已登录 npm 并完成一次 2FA 验证）：
 
 ```sh
 npm trust github dsh-workspace-file-references \
   --repo vrvtvy/dsh-workspace-file-references \
-  --file release.yml --allow-publish \
+  --file release.yml --allow-publish --yes \
   --registry=https://registry.npmjs.org/
 ```
 
