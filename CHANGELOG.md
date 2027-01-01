@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.1.2] - 2027-01-01
+
+### 维护 / Maintenance
+
+- 清理仓库早期含未脱敏截图的提交历史后重建发布仓库，并通过本版本验证 Trusted Publishing（OIDC）自动发布链路。插件功能与 `0.1.1` 一致。
+
 ## [0.1.1] - 2026-12-31
 
 ### 改进 / Improvements
