@@ -5,6 +5,8 @@ English | [中文](README.md) | [Changelog](CHANGELOG.md)
 [![CI](https://github.com/vrvtvy/dsh-workspace-file-references/actions/workflows/ci.yml/badge.svg)](https://github.com/vrvtvy/dsh-workspace-file-references/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![npm](https://img.shields.io/npm/v/dsh-workspace-file-references.svg)](https://www.npmjs.com/package/dsh-workspace-file-references)
+[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
+[![awesome-dsh-plugin](https://img.shields.io/badge/awesome--dsh--plugin-listed-4D6BFE?style=flat-square)](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
 
 A [DeepSeek Harness](https://deepseek-harness.github.io/deepseek-harness/) (DSH) plugin: when you type `@` in the composer to reference files, it lists files and folders from **every directory** of the session's workspace environment, not only the main working directory.
 
